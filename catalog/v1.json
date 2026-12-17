@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "items": [
+    {
+      "id": "walnut-veneer-1k", "category": "board", "brand": "Poly Haven", "code": "Walnut Veneer",
+      "source": "https://polyhaven.com/a/walnut_veneer",
+      "license": "CC0", "texture": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/walnut_veneer/walnut_veneer_diff_1k.jpg",
+      "sha256": "d8c971e403b185b5c350d1e6fa75c3e7fcc36130781c7686263f6bcd23ac4db1"
+    },
+    {
+      "id": "egger-h1180-st37", "category": "board", "brand": "EGGER", "code": "H1180 ST37",
+      "source": "https://www.egger.com/en/furniture-interior-design/decors/H1180_37?lci=Y29sbD0xNzE5Jm5jPW5hdzEg",
+      "license": "reference", "texture": null, "sha256": null
+    },
+    {
+      "id": "kronospan-k003-pw", "category": "board", "brand": "Kronospan", "code": "K003 PW",
+      "source": "https://kronospan.com/bg_BG/decors/view/kronoart/fundamentals/K003/",
+      "license": "reference", "texture": null, "sha256": null
+    },
+    {"id":"chalk","category":"paint","brand":"Contour","code":"Chalk","hex":"EEEAE0"},
+    {"id":"clay","category":"paint","brand":"Contour","code":"Clay","hex":"B38169"},
+    {"id":"sage","category":"paint","brand":"Contour","code":"Sage","hex":"9DA899"},
+    {"id":"graphite","category":"paint","brand":"Contour","code":"Graphite","hex":"414447"},
+    {"id":"p8030","category":"moulding","brand":"Orac","code":"P8030","lengthMM":2000,"widthMM":41,"depthMM":17,
+      "source":"https://www.oracdecor.com/media/wysiwyg/assets/MP086/MP086-001-Spread-Orac-Catalogus-EN-NL-FR-DE-ES-DIGITAAL-spreads.pdf#page=64"},
+    {"id":"p8020","category":"moulding","brand":"Orac","code":"P8020","lengthMM":2000,"widthMM":60,"depthMM":26,
+      "source":"https://www.oracdecor.com/media/wysiwyg/assets/MP086/MP086-001-Spread-Orac-Catalogus-EN-NL-FR-DE-ES-DIGITAAL-spreads.pdf#page=64"},
+    {"id":"eph2900121","category":"socket","brand":"Schneider Electric","code":"Asfora EPH2900121","widthMM":83,"heightMM":83,
+      "source":"https://eshop.se.com/bg/asfora-enojna-vti-nica-16a-bela-eph2900121.html"},
+    {"id":"eph0100121","category":"lightSwitch","brand":"Schneider Electric","code":"Asfora EPH0100121","widthMM":83,"heightMM":83,
+      "source":"https://eshop.se.com/bg/asfora-1pole-switch-10ax-screwless-white-eph0100121.html"}
+  ]
+}
